@@ -1,0 +1,7 @@
+
+# database password for this server (copy includes/config.example.php to make it)
+includes/config.php
+
+# emails saved by the site on localhost
+mail-log/*.log
+
